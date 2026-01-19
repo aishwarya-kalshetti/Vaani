@@ -29,6 +29,20 @@
 
 ---
 
+## 🎬 Demo Video
+
+<div align="center">
+
+[![Watch Demo Video](https://img.shields.io/badge/▶️_Watch_Demo-Google_Drive-4285f4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1JMMOioTnUGeVnEVHKy_aen9U-U04ULEN/view?usp=sharing)
+
+**[📺 Click here to watch the full demo video](https://drive.google.com/file/d/1JMMOioTnUGeVnEVHKy_aen9U-U04ULEN/view?usp=sharing)**
+
+*See Vaani in action - Real-time multilingual voice conversations powered by Gemini AI*
+
+</div>
+
+---
+
 ## ✨ Key Features
 
 ### 🎤 Real-Time Voice Conversations
